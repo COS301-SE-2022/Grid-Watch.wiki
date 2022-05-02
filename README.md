@@ -38,7 +38,7 @@ About Us:
 
 #### Joshua Young
 * Personally: 
-* Professionally: https://www.linkedin.com/in/josh-young-897522239
+* Professionally: https://www.linkedin.com/in/joshua-young-897522239
 
 #### Anru Nel
 * Personally: 
