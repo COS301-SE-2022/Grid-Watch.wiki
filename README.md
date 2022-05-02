@@ -23,11 +23,11 @@ Applications:
 
 Specifications:
 
-[Our SRS Documentation]*(www.google.com)
+[Our SRS Documentation](www.google.com)
 
 Project Board:
 
-[Our Teams Project Board]*(www.google.com)
+[Our Teams Project Board](www.google.com)
 
 FAQ:
 
