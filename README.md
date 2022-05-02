@@ -43,15 +43,3 @@ About Us:
 #### Anru Nel
 * Personally: 
 * Professionally: https://www.linkedin.com/in/anru-nel-0a0838b1/
-Anru Nel:
-3rd Year BSc Computer Science student with extensive programming knowledge regarding the frontend and
-backend. This will allow me to help develop software that meets the needs of the given project. Familiarity with
-using Python for Mathematics and using TeX syntax. Being familiar with university level Mathematics and Artificial
-Intelligence will give me insight with regards to the project and will also allow me to make meaningful
-contributions.
-I also have experience with using software design patterns, methodologies and architecture to design and code
-programs to solve problems. Our knowledge regarding Software methodologies would allow us to apply
-methodologies such as Scrum to work efficiently and effectively to complete the project.
-Skills that I lack experience in is using hosting services and database management systems such as PostgreSQL.
-The necessary research will be done to ensure that I become familiar with PostgreSQL.
-
