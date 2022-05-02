@@ -36,4 +36,9 @@ About Us:
 * Personally: 
 * Professionally: 
 
+#### Joshua Young
+* Personally: 
+* Professionally: linkedin.com/in/josh-young-897522239
+
+
 
