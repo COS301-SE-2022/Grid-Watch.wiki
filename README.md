@@ -37,10 +37,7 @@ About Us:
 * Professionally: 
 
 #### Joshua Young
-* Personally: I am a 3rd Year BSc Computer Science student with experience in multiple programming languages (Java, Python, C++,
-Assembly, Delphi) that will aid in the development of the software system. Familiar with Web development languages (HTML, CSS,
-PHP, Javascript, Typescript, Angular). Experience in Artificial Intelligence and LaTeX . Familiar with database manipulation languages such as SQL. Software Engineering skills such as using
-Design Patterns, Methodologies and Software Architecture to solve given problems.
+* Personally:
 * Professionally: https://www.linkedin.com/in/joshua-young-897522239
 
 #### Anru Nel
