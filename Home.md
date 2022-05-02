@@ -1,4 +1,7 @@
-Welcome to the Grid-Watch wiki!
+GridWatch
+===============
+Created by the Denied Access Team of the University of Pretoria COS 301 Module
+---------------
 
 Here you will find the details of the GridWatch Application as done by the following contributors:
 
