@@ -9,9 +9,9 @@ Here you will find the details of the GridWatch Application as done by the follo
 * Thebe Kgaphola (u18371435)
 
 Applications:
-[GridWatch User Application]<www.google.com>
-[GridWatch Technician Application]<www.google.com>
-[GridWatch Authorized Official Application] <www.google.com>
+[GridWatch User Application](www.google.com)
+[GridWatch Technician Application](www.google.com)
+[GridWatch Authorized Official Application](www.google.com)
 
 Specifications:
 
