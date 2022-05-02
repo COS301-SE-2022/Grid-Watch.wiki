@@ -1,10 +1,6 @@
 # GridWatch
 
 ### Created by the Denied Access Team of the University of Pretoria COS 301 Module
-
-
-Here you will find the details of the GridWatch Application as done by the following contributors:
-
 * Anru Nel (u20646284)
 * Joshua Young (u20442018)
 * Leonardo Wessels (u17229457)
@@ -19,4 +15,7 @@ Applications:
 Specifications:
 
 FAQ:
+
+About Us:
+#### Leonardo Wessels
 
