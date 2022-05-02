@@ -2,11 +2,11 @@ Welcome to the Grid-Watch wiki!
 
 Here you will find the details of the GridWatch Application as done by the following contributors:
 
-* Anru Nel (u20646284)
-* Joshua Young (u20442018)
-* Leonardo Wessels (u17229457)
-* Tshegofatsho Motlatle (u17066736)
-* Thebe Kgaphola (u18371435)
+> Anru Nel (u20646284)
+> Joshua Young (u20442018)
+> Leonardo Wessels (u17229457)
+> Tshegofatsho Motlatle (u17066736)
+> Thebe Kgaphola (u18371435)
 
 Applications:
 * [GridWatch User Application](www.google.com)
