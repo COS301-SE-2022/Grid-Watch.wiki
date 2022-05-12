@@ -91,4 +91,8 @@ for easy maintenance.
 [Our Contracts](https://docs.google.com/document/d/1_MseKhbbCtb429Wd2ccoPvzcKfJ5YGE39PJHzBluYms/edit?usp=sharing)
 
 ## Class Diagram
+
+![Class Diagram](https://user-images.githubusercontent.com/100613227/168155525-e9d6675a-b271-480d-91c9-bcda1c0cbcde.jpg)
+
+
 ## Trace-ability Matrix
