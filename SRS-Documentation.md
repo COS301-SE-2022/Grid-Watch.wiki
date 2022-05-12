@@ -65,13 +65,30 @@ This would be the group of people that receive dispatched issues from the City O
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1.1.	GS shall provide the estimated progress of a ticket to the user  
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1.2.	GS shall provide the estimated cost of a ticket to the user  
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1.3.	GS shall provide the ticket start date to a user  
-        6.1.2.	GS shall allow users to upvote tickets for a higher priority  
-### Subsytems
+        6.1.2.	GS shall allow users to up-vote tickets for a higher priority  
+### Subsystems
 
 ![Gridwatch](https://user-images.githubusercontent.com/100613227/168118471-84b41dc2-fa2d-4f73-99e9-f2471d5dffe7.jpg)
 
-## Service Contracts
-## Class Diagram
-## Use Case Diagram
 ## Quality Requirements
+
+1. Scalability  
+    1.1. The system must be able to handle a few million users.   
+    1.2. The system must be available on multiple platforms including Windows, MacOs, Android and IOS.  
+2. Reliability  
+    2.1. The system must have an aspect of redundancy to cater for outages and problems that may occur such that the system can recover from disasters.  
+    2.2.  The GS must be available 24/7 since users must have the ability to report faults at any moment.  
+3. Maintainability  
+    3.1. The system must be designed in such a manner that all the features are isolated from one another
+for easy maintenance.
+4. Security  
+    4.1. The users’ data and other sensitive information must be encrypted.  
+5. Data integrity  
+    5.1. The integrity of the users’ data must be upheld by only allowing administrative users to access sensitive information.
+
+## Service Contracts
+
+[Our Contracts](https://docs.google.com/document/d/1_MseKhbbCtb429Wd2ccoPvzcKfJ5YGE39PJHzBluYms/edit?usp=sharing)
+
+## Class Diagram
 ## Trace-ability Matrix
