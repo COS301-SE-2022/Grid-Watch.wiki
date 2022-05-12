@@ -9,10 +9,6 @@
 
 ## User Characteristics
 ## Functional Requirements
-### Functional Requirements
-# SRS Functional Requirements
-## As follows are the function and non-functional requirements for the Gridwatch System henceforth referred to as the GS
-### Functional Requirements
 1.	GS shall allow a user to register an account with the GS  
     1.1.	GS shall provide a user the same issue registration functionality as a guest  
     1.2.	GS shall register tickets that are created by a user to that user  
