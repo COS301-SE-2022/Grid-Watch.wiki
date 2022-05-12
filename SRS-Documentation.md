@@ -7,7 +7,21 @@
 * Tshegofatsho Motlatle (u17066736)
 * Thebe Kgaphola (u18371435)
 
+## Introduction
+The vision of this project is to provide a customer relationship manager for a citizen who would like to report and receive feedback on a municipal issue that they are experiencing in their area. The goal is to provide an easy to follow, consistently updated, system that will serve as a way for a customer to keep track of their issues and a management system for city officials and technician teams trying to resolve the issue. 
+
+The need for this application is seen daily. With multiple reports of hundreds of "check-up" calls happening daily on our municipal grid ([2000 Calls Linked to Power Outages](https://ewn.co.za/2022/04/11/over-2-000-phone-calls-logged-with-jhb-city-power-due-outages-linked-to-rain), [Electrical Outage Results in 800 calls](https://tdpelmedia.com/13-suburbs-without-electricity-as-disrespectful-city-power-deals-with-more-than-800-calls), [Power Outage Results in 3000 Calls](https://947.co.za/articles/2022/04/16/city-power-hopes-to-restore-power-to-several-areas-after-receiving-3-000-calls)) the need for a system which can streamline this process is almost essential. We intend to provide a ticketing system which allows for this check-up system with some automated features.
 ## User Characteristics
+
+1. Normal User  
+This would define a typical everyday user of the GridWatch System. This user would use the system to create an issue, edit an issue, check information about their issue and view issues in their area.
+
+2. City Official  
+This would be a member of a city municipality who would use the system to dispatch issues, sort through all issues based on their features and view all issues that are open
+
+3. Technician Team
+This would be the group of people that receive dispatched issues from the City Officials. The tech teams would use this system to update progress issues, accept or deny new requests and provide other basic information about issues.
+
 ## Functional Requirements
 1.	GS shall allow a user to register an account with the GS  
     1.1.	GS shall provide a user the same issue registration functionality as a guest  
