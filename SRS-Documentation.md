@@ -35,6 +35,7 @@ This would be the group of people that receive dispatched issues from the City O
     2.2.	GS shall allow a water supply failure to be registered  
     2.3.	GS shall allow a pothole to be registered  
     2.4.	GS shall allow a sinkhole to be registered  
+    2.5  GS shall allow a user to upload a picture with the issue they are registering
     2.5.	GS shall provide a guest facility to provide more information about the issue being registered  
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1.	GS shall require a user to pin the location of the issue being registered  
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.2.	GS shall require a user to take a picture of the issue being registered  
@@ -46,26 +47,36 @@ This would be the group of people that receive dispatched issues from the City O
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.1.2.	GS shall allow an official to sort tickets by ticket progress  
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.1.3.	GS shall allow an official to sort tickets by pending acceptance status  
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.1.4.	GS shall allow an official to sort tickets by ticket opened status  
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.1.5.	GS shall allow an official to sort tickets by ticket location
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.1.6.	GS shall allow an official to sort tickets by the date the ticket was created
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.2.	GS shall display average time to complete similar issues  
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.3.	GS shall allow a ticket to be explored  
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.3.1.	GS shall allow an official to request the dispatch of a technical team   
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.3.1.	GS shall allow an official the option to dispatch a ticket to tech teams
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.3.1.1.	GS shall ensure that tickets are automatically sent to relevant tech teams
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.3.2.	GS shall allow an official to view details about a user created issue  
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.3.3.	GS shall allow an official to update the status of a ticket
 4.	GS shall communicate newly registered issues to authorized officials  
     4.1.	GS shall create an entry for the registered issue on the GSWP
+    4.2  GS shall send a notification to authorized officials currently using the GS
 5.	GS shall provide a cell phone application for technicians  
-    5.1.	GS shall create work requests ticket for issues brought forward by authorized officials  
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1.1.	GS shall allow a technician to request or deny work requests  
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1.2.	GS shall upon a work request acceptance, allow a technician to communicate work request details with the public  
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1.2.1.	GS shall communicate to the public a work requests work start date  
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1.2.2.	GS shall communicate to the public a work requests estimated repair cost  
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1.2.3.	GS shall communicate to the public a work requests estimated repair time
+    5.1.	GS shall display tickets relevant to the technicians
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1.1.	GS shall allow a pending ticket to be explored
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1.1.1	GS shall allow a pending ticket to be accepted or denied
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1.1.1.1	GS shall, upon a ticket being accepted, assign the ticket to the accepting tech team
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1.1.1.2	GS shall, upon a ticket being denied, mark the ticket as not suitable for the denying tech team.
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1.2.	GS shall allow an accepted ticket to be explored
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1.2.1	GS shall allow a technician to communicate ticket details with the public  
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1.2.1.	GS shall communicate to the public a ticket work start date  
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1.2.2.	GS shall communicate to the public a ticket estimated repair cost  
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1.2.3.	GS shall communicate to the public a ticket estimated repair time
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.1.2.2	GS shall allow a technician to update the status of a ticket
 6.	GS shall provide a cell phone application for the public  
     6.1.	GS shall facilitate a user viewing all reported outages in their area  
         6.1.1.	GS shall provide information about specific outages in a user’s area  
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1.1.	GS shall provide the estimated progress of a ticket to the user  
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1.2.	GS shall provide the estimated cost of a ticket to the user  
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1.3.	GS shall provide the ticket start date to a user  
-        6.1.2.	GS shall allow users to up-vote tickets for a higher priority  
+        6.1.2.	GS shall allow users to up-vote tickets and for that tickets up-votes to be attached to the issue
 ### Subsystems
 
 ![Gridwatch](https://user-images.githubusercontent.com/100613227/168118471-84b41dc2-fa2d-4f73-99e9-f2471d5dffe7.jpg)
