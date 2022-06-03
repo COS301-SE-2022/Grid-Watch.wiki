@@ -85,13 +85,13 @@ This would be the group of people that receive dispatched issues from the City O
 ## Quality Requirements
 
 1. Scalability  
-    1.1. The system must be able to service requests from up to 100 000 users within 10 seconds.
+    1.1. The system must be able to service requests from up to 100 000 users within 10 seconds.  
     1.2. The system must have a serviceable (meaning providing an application which meets core requirements) to the following Operating Systems including Windows, MacOs, Android and IOS.
 2. Reliability  
     2.1. The system must not, in the case of an unexpected event, lose user information.  
-    2.2. The system must not, in the case of an unexpected event, lost ticket information.
-    2.3. The system should be usable again within 30 minutes of an unexpected event. 
-    2.2. There should not be a time where the system is unavailable except for an unexpected event. 
+    2.2. The system must not, in the case of an unexpected event, lost ticket information.  
+    2.3. The system should be usable again within 30 minutes of an unexpected event.  
+    2.4. There should not be a time where the system is unavailable except for an unexpected event. 
 3. Maintainability  
     3.1. Each application should run independent of one another meaning that if one application were to be disabled or not run that other applications should be usable.
 4. Security  
