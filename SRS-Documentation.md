@@ -85,18 +85,23 @@ This would be the group of people that receive dispatched issues from the City O
 ## Quality Requirements
 
 1. Scalability  
-    1.1. The system must be able to handle a few million users.   
-    1.2. The system must be available on multiple platforms including Windows, MacOs, Android and IOS.  
+    1.1. The system must be able to service requests from up to 100 000 users within 10 seconds.
+    1.2. The system must have a serviceable (meaning providing an application which meets core requirements) to the following Operating Systems including Windows, MacOs, Android and IOS.
 2. Reliability  
-    2.1. The system must have an aspect of redundancy to cater for outages and problems that may occur such that the system can recover from disasters.  
-    2.2.  The GS must be available 24/7 since users must have the ability to report faults at any moment.  
+    2.1. The system must not, in the case of an unexpected event, lose user information.  
+    2.2. The system must not, in the case of an unexpected event, lost ticket information.
+    2.3. The system should be usable again within 30 minutes of an unexpected event. 
+    2.2. There should not be a time where the system is unavailable except for an unexpected event. 
 3. Maintainability  
-    3.1. The system must be designed in such a manner that all the features are isolated from one another
-for easy maintenance.
+    3.1. Each application should run independent of one another meaning that if one application were to be disabled or not run that other applications should be usable.
 4. Security  
-    4.1. The users’ data and other sensitive information must be encrypted.  
-5. Data integrity  
-    5.1. The integrity of the users’ data must be upheld by only allowing administrative users to access sensitive information.
+    4.1. Every password stored should be hashed.
+    4.2. Every password should have salt added to it and this salt should be hashed and stored.
+    4.3. Every input that would send a query through to a database should be sanitized.
+5. Usability 
+    5.1. Every page which is presented to a user will have a back button
+    5.2. No page presented to a user will contain any dead links.
+    5.3. No page should have overlapping content at any screen size.  
 
 ## Service Contracts
 
