@@ -95,8 +95,8 @@ This would be the group of people that receive dispatched issues from the City O
 3. Maintainability  
     3.1. Each application should run independent of one another meaning that if one application were to be disabled or not run that other applications should be usable.
 4. Security  
-    4.1. Every password stored should be hashed.
-    4.2. Every password should have salt added to it and this salt should be hashed and stored.
+    4.1. Every password stored should be hashed.  
+    4.2. Every password should have salt added to it and this salt should be hashed and stored.  
     4.3. Every input that would send a query through to a database should be sanitized.
 5. Usability  
     5.1. Every page which is presented to a user will have a back button  
