@@ -113,8 +113,23 @@ This would be the group of people that receive dispatched issues from the City O
 
 
 ## Trace-ability Matrix
+
 ![image](https://user-images.githubusercontent.com/100613227/168158965-4b20a046-3ff2-43d2-acf6-00b5d2ed59d7.png)
 
 ## User Stories
+
 ![image](https://user-images.githubusercontent.com/100613227/168221713-c603d7a1-4882-4509-9ef6-1629bd9c2503.png)
 
+## Architecture
+In this section we will discuss the architectures that our system will use.
+
+### Design Strategy
+
+### Styles
+
+
+### Design & Pattern
+
+### Constraints
+
+## Technology Choices
