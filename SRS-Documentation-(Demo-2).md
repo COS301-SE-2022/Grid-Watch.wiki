@@ -124,11 +124,21 @@ This would be the group of people that receive dispatched issues from the City O
 In this section we will discuss the architectures that our system will use.
 
 ### Design Strategy
+Our choice for the choice of architectural design strategy was to use the decompositional strategy. This strategy means that we are able to generate our approach to choosing architectural patterns by reducing our use cases into sub-systems and identifying suitable architectural patterns to suit the needs of the specific sub-system. 
 
 ### Styles
+There are two primary choices of styles that we would like to represent in our system:  
+1. SOA - Service-Oriented Architecture. This style was chosen as the system will need to communicate with an API and to a shared database. Each of these will need to act as a service consumer and sometimes as a service provider. The system will also need to integrate some AI technologies which may not be written in the same language as front-end services or the system API. 
 
+### Design & Pattern  
+  
+Below is a visual representation of our entire systems architecture:
 
-### Design & Pattern
+![Design Patterns](https://user-images.githubusercontent.com/100613227/172623161-b12f55a2-d333-40c4-b7ff-480be4c33b7f.jpg)
+
+A brief re-explanation of the system should be given before continuing. Above we see 3 separate clients being represented which all communicate with the same centralised database. These clients are each 2 layered architectures and each client performs its own operations. Each client, while having a similar structure, each are present to serve a different user of the system.
+
+From here we will present an explanation for each new architecture. 
 
 ### Constraints
 
