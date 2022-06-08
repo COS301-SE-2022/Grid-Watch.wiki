@@ -134,12 +134,21 @@ There are two primary choices of styles that we would like to represent in our s
   
 Below is a visual representation of our entire systems architecture:
 
-![Design Patterns](https://user-images.githubusercontent.com/100613227/172623161-b12f55a2-d333-40c4-b7ff-480be4c33b7f.jpg)
+![Arch3](https://user-images.githubusercontent.com/100613227/172642162-dba86abd-e687-43c5-b4c8-971277ee891d.jpg)
 
 A brief re-explanation of the system should be given before continuing. Above we see 3 separate clients being represented which all communicate with the same centralised database. These clients are each 2 layered architectures and each client performs its own operations. Each client, while having a similar structure, each are present to serve a different user of the system.
 
-From here we will present an explanation for each new architecture. 
+From here we will present an explanation for each architecture. 
+
+1. The use of a layered architecture allows us to separate our front-end sub-systems from our application layers sub-systems providing. This provides scalability as more layers can be introduced and flexibility as changes need only be made in their specific layer. 
+2. For our presentation layer we are using an MVC architecture to manage our front-end systems and provide an up to date view for our users. Using an MVC architecture also allows for modular updates and contributes towards our quick loading client.
+3. The system will require some AI functionality at each client and to service this we are using a main program and subroutine architecture. This architecture enables us to have one main AI program that can easily be added to and modified. 
 
 ### Constraints
+
+1. Clients developed should be cross-platform. Mobile applications should service both IOS and Android while web clients should service Windows and MacOS
+2. The architecture that is chosen should be easily scalable. 
+3. The system should be able to be hosted using cloud services. 
+
 
 ## Technology Choices
