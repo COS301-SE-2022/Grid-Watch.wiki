@@ -128,7 +128,8 @@ Our choice for the choice of architectural design strategy was to use the decomp
 
 ### Styles
 There are two primary choices of styles that we would like to represent in our system:  
-1. SOA - Service-Oriented Architecture. This style was chosen as the system will need to communicate with an API and to a shared database. Each of these will need to act as a service consumer and sometimes as a service provider. The system will also need to integrate some AI technologies which may not be written in the same language as front-end services or the system API. 
+1. Service-Oriented Architectures. This style was chosen as the system will need to communicate with an API and to a shared database. Each of these will need to act as a service consumer and sometimes as a service provider. The system will also need to integrate some AI technologies which may not be written in the same language as front-end services or the system API. 
+2. Layered Architectures. This style lends itself directly to scalability. We intend to use this style to facilitate many users.
 
 ### Design & Pattern  
   
