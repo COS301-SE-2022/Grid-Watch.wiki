@@ -135,7 +135,7 @@ There are two primary choices of styles that we would like to represent in our s
   
 Below is a visual representation of our entire systems architecture:
 
-![Arch3](https://user-images.githubusercontent.com/100613227/172642162-dba86abd-e687-43c5-b4c8-971277ee891d.jpg)
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/100613227/172830486-b0f4a0f8-c944-44a6-94fe-32183bcf8fd6.png)
 
 A brief re-explanation of the system should be given before continuing. Above we see 3 separate clients being represented which all communicate with the same centralised database. These clients are each 2 layered architectures and each client performs its own operations. Each client, while having a similar structure, each are present to serve a different user of the system.
 
