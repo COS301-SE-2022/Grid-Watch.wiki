@@ -82,26 +82,6 @@ This would be the group of people that receive dispatched issues from the City O
 
 ![Gridwatch](https://user-images.githubusercontent.com/100613227/168118471-84b41dc2-fa2d-4f73-99e9-f2471d5dffe7.jpg)
 
-## Quality Requirements
-
-1. Scalability  
-    1.1. The system must be able to service requests from up to 100 000 users within 10 seconds.  
-    1.2. The system must have a serviceable (meaning providing an application which meets core requirements) to the following Operating Systems including Windows, MacOs, Android and IOS.
-2. Reliability  
-    2.1. The system must not, in the case of an unexpected event, lose user information.  
-    2.2. The system must not, in the case of an unexpected event, lost ticket information.  
-    2.3. The system should be usable again within 30 minutes of an unexpected event.  
-    2.4. There should not be a time where the system is unavailable except for an unexpected event. 
-3. Maintainability  
-    3.1. Each application should run independent of one another meaning that if one application were to be disabled or not run that other applications should be usable.
-4. Security  
-    4.1. Every password stored should be hashed.  
-    4.2. Every password should have salt added to it and this salt should be hashed and stored.  
-    4.3. Every input that would send a query through to a database should be sanitized.
-5. Usability  
-    5.1. Every page which is presented to a user will have a back button  
-    5.2. No page presented to a user will contain any dead links.    
-    5.3. No page should have overlapping content at any screen size.  
 
 ## Service Contracts
 
@@ -130,6 +110,35 @@ Our architectural design strategy choice was to use the decompositional strategy
 There are two primary choices of styles that we would like to represent in our system:  
 1. Service-Oriented Architectures. This style was chosen as the system will need to communicate with an API and to a shared database. Each of these will need to act as a service consumer and sometimes as a service provider. The system will also need to integrate some AI technologies which may not be written in the same language as front-end services or the system API. 
 2. Layered Architectures. This style lends itself directly to scalability. We intend to use this style to facilitate many users.
+
+### Quality Requirements
+
+1. Scalability  
+    1.1. The system must be able to service requests from up to 100 000 users within 10 seconds.  
+    1.2. The system must have a serviceable (meaning providing an application which meets core requirements) to the following Operating Systems including Windows, MacOs, Android and IOS.
+    1.3. The system should allow for a database to be able to hold up to 100 000 entries.    
+2. Reliability  
+    2.1. The system must not, in the case of an unexpected event, lose user information.  
+    2.2. The system must not, in the case of an unexpected event, lost ticket information.  
+    2.3. The system should be usable again within 30 minutes of an unexpected event.  
+    2.4. There should not be a time where the system is unavailable except for an unexpected event. 
+3. Maintainability  
+    3.1. Each application should run independent of one another meaning that if one application were to be disabled or not run that other applications should be usable.
+4. Security  
+    4.1. Every password stored should be hashed.  
+    4.2. Every password should have salt added to it and this salt should be hashed and stored.  
+    4.3. Every input that would send a query through to a database should be sanitized.
+    4.4. A password hash should have an efficiency of 80% over 10 000 entry attempts.
+5. Usability  
+    5.1. Every page which is presented to a user will have a back button. 
+    5.2. No page presented to a user will contain any dead links.    
+    5.3. No page should have overlapping content at any screen size.
+    5.4. Within an application every page should be reachable using button navigation.  
+    5.5. On any page text should not be obscured by colours of backgrounds. 
+    5.6. No button which produces a pop-up will not contain a back button to navigate to a previous page.
+6. Modularity
+    6.1. A new application with no API end-points and a hello world entry page should be able to be generated within an hour.
+    6.2. Removing a relation from a schema should not effect CRUD operations performed on another relation where the deleted relation was not used to obtain an identifier in the other relation. 
 
 ### Design & Pattern  
   
@@ -188,7 +197,7 @@ The choices which were considered for our back-end system were:
     * Cons - Single Processor optimised, large number of nested callbacks and difficulty with relational DB.
     * How does the technology fit within our architecture? NodeJS, being a foundation for NestJS, offers similar benefits but is not as scalable and can affect usability when longer operations are performed.
 3. ExpressJS
-    * This is a NodeJS framework which facilitates the building of server side applicaitions in a customisable and efficient manner. 
+    * This is a NodeJS framework which facilitates the building of server side applications in a customisable and efficient manner. 
     * Pros - Well documented, very flexible and widely supported.
     * Cons - Must be strictly maintained to avoid structural issues.
     * How does the technology fit within our architecture? ExpressJS is quite similar to NestJS in that both offer a solution to NodeJS fallbacks however ExpressJS allows a user more potential complexity with higher scale and integrating more features as any pattern can be used to extend your system which can affect efficiency of the system.
