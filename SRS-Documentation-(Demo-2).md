@@ -153,7 +153,7 @@ From here we will present an explanation for each architecture.
 
 
 ## Technology Choices
-1. Front-end: Angular
+1. Front-end: AngularJS
 2. Back-end: Narwhal and NestJS
 3. Database: PostgreSQL
 4. Hosting: Azure
