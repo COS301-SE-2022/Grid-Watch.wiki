@@ -151,9 +151,65 @@ From here we will present an explanation for each architecture.
 2. The architecture that is chosen should be easily scalable. 
 3. The system should be able to be hosted using cloud services. 
 
-
 ## Technology Choices
-1. Front-end: AngularJS
-2. Back-end: Narwhal and NestJS
-3. Database: PostgreSQL
-4. Hosting: Azure
+Here we wish to discuss the different technologies that we will be using and how these technologies were chosen in comparison to some of their counterparts. The intended architecture that we wish to use and its impact will be highlighted in our decision. We have split the technologies we wish to use to different layers 
+
+### Front End  
+The choices which were considered for our front-end system were:
+1. AngularJS
+    * Angular is an open source front-end framework renowned for its efficiency. 
+    * Pros - Reusable components, two-way data binding, allows for dependency injection and creates responsive websites.
+    * Cons - Limited SEO options.
+    * How does the technology fit within our architecture? Angular integrates incredibly well with layered systems as its self contained nature can be described in the application layer. React lends is also easily modifiable to service our SOA style. 
+2. ReactJS
+    * React is an open source UI creator by means of using UI components.
+    * Pros - Reusable components, create responsive websites. 
+    * Cons - Poor Documentation and limited SEO options. 
+    * How does the technology fit within our architecture? ReactJS allows for similar scalability to Angular thus integrating well with our design style. 
+3. BackBone.js
+    * Backbone is a JS library providing key-value binding and custom events.
+    * Pros - Lightweight, custom events and more easily communicate with API.
+    * Cons - Slow and high debugging difficulty.
+    * How does the technology fit within our architecture?
+    
+    
+Our final choice was to use AngularJS as this fits with both of our Architectural Styles and will scale effectively while also fitting into a layer of our layered architectural pattern.
+
+### Back-end
+The choices which were considered for our back-end system were:
+1. NestJS
+    * This is a NodeJS framework which facilitates the building of server side applications built towards a specific standard or with a specific structure in mind. 
+    * Pros - Easily test code, easily customisable API endpoints and is self-contained.
+    * Cons - Complexity and potential difficulty debugging.
+    * How does the technology fit within our architecture? NestJS meets modularity as a quality requirement concern and is very scalable with how easy it is to generate and interact with code. 
+2. NodeJS
+    * This is a back-end runtime environment built on JS to serve application. 
+    * Pros - Asynchronous calls, NPM package manager and large support. 
+    * Cons - Single Processor optimised, large number of nested callbacks and difficulty with relational DB.
+    * How does the technology fit within our architecture? NodeJS, being a foundation for NestJS, offers similar benefits but is not as scalable and can affect usability when longer operations are performed.
+3. ExpressJS
+    * This is a NodeJS framework which facilitates the building of server side applicaitions in a customisable and efficient manner. 
+    * Pros - Well documented, very flexible and widely supported.
+    * Cons - Must be strictly maintained to avoid structural issues.
+    * How does the technology fit within our architecture? ExpressJS is quite similar to NestJS in that both offer a solution to NodeJS fallbacks however ExpressJS allows a user more potential complexity with higher scale and integrating more features as any pattern can be used to extend your system which can affect efficiency of the system.
+    
+The choice here was primarily between NestJS and ExpressJS as the functionality which they provide in addition to NodeJs is essential to our system. Finally our decided technology was to use NestJS as it relates to our styles, strategies and patterns well while also integrating well with AngularJS. 
+
+### Database
+1. PostgreSQL
+    * This is a Relational DB Management System (RDBMS).
+    * Pros - Highly expandable, SQL standard compliant and has complex data types. 
+    * Cons - Potentially low entry reading speeds. 
+    * How does the technology fit within our architecture? PostgreSQL offers largely scalable and efficient database creation and access while being reliable.
+2. MongoDB
+    * Document-Oriented database program. Structured documents with optional relations are used to generate database.
+    * Pros - Wide range of supported languages, high speed and simple to use. 
+    * Cons - Joining tables for queries, limited size and high memory usage.
+    * How does the technology fit within our architecture? MongoDB prioritises efficiency and usability. 
+3. MySQL
+    * This is a Relational DB Management System (RDBMS).
+    * Pros - Multi-platform and portable.
+    * Cons - Large databases are inefficient, prone to data corruption.
+    * How does the technology fit within our architecture? MySQL offers usability and simplistic querying.
+
+Finally our decision was to use PostgreSQL as reliability is essential to our system and any efficiency trade off that would be gained by using MongoDB is outweighed by the scalability of PostGreSQL. 
