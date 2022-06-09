@@ -124,7 +124,7 @@ This would be the group of people that receive dispatched issues from the City O
 In this section we will discuss the architectures that our system will use.
 
 ### Design Strategy
-Our choice for the choice of architectural design strategy was to use the decompositional strategy. This strategy means that we are able to generate our approach to choosing architectural patterns by reducing our use cases into sub-systems and identifying suitable architectural patterns to suit the needs of the specific sub-system. 
+Our architectural design strategy choice was to use the decompositional strategy. This strategy means that we are able to generate our approach to choosing architectural patterns by reducing our use cases into sub-systems and identifying suitable architectural patterns to suit the needs of the specific sub-system. 
 
 ### Styles
 There are two primary choices of styles that we would like to represent in our system:  
@@ -141,7 +141,7 @@ A brief re-explanation of the system should be given before continuing. Above we
 
 From here we will present an explanation for each architecture. 
 
-1. The use of a layered architecture allows us to separate our front-end sub-systems from our application layers sub-systems providing. This provides scalability as more layers can be introduced and flexibility as changes need only be made in their specific layer. 
+1. The use of a layered architecture allows us to separate our front-end sub-systems from our application layers sub-systems. This provides scalability as more layers can be introduced and flexibility as changes need only be made in their specific layer. 
 2. For our presentation layer we are using an MVC architecture to manage our front-end systems and provide an up to date view for our users. Using an MVC architecture also allows for modular updates and contributes towards our quick loading client.
 3. The system will require some AI functionality at each client and to service this we are using a main program and subroutine architecture. This architecture enables us to have one main AI program that can easily be added to and modified. 
 
