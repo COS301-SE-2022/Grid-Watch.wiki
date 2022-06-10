@@ -136,7 +136,7 @@ There are two primary choices of styles that we would like to represent in our s
     5.4. Within an application every page should be reachable using button navigation.  
     5.5. On any page text should not be obscured by colours of backgrounds.    
     5.6. No button which produces a pop-up will not contain a back button to navigate to a previous page.
-6. Modularity
+6. Modularity  
     6.1. A new application with no API end-points and a hello world entry page should be able to be generated within an hour.  
     6.2. Removing a relation from a schema should not effect CRUD operations performed on another relation where the deleted relation was not used to obtain an identifier in the other relation. 
 
