@@ -78,6 +78,14 @@ This would be the group of people that receive dispatched issues from the City O
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1.2.	GS shall provide the estimated cost of a ticket to the user  
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1.3.	GS shall provide the ticket start date to a user  
         6.1.2.	GS shall allow users to up-vote tickets and for that tickets up-votes to be attached to the issue
+
+REMAINING REQUIREMENTS AS AT DEMO 3
+1.4.
+3.1.3.1.1.
+4.2.
+5.1.
+5.1.1.1.2.
+
 ### Subsystems
 
 ![Gridwatch](https://user-images.githubusercontent.com/100613227/168118471-84b41dc2-fa2d-4f73-99e9-f2471d5dffe7.jpg)
