@@ -8,4 +8,6 @@ Please consult the following links for versions or navigate using the panel on t
 
 [Demo 2 SRS](https://github.com/COS301-SE-2022/Grid-Watch/wiki/SRS-Documentation-(Demo-2))
 
+[Demo 3 SRS](https://github.com/COS301-SE-2022/Grid-Watch/wiki/SRS-Documentation-(Demo-3))
+
 Thank you!
