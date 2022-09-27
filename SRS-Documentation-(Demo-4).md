@@ -56,8 +56,7 @@ This would be the group of people that receive dispatched issues from the City O
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.3.2.	GS shall allow an official to view details about a user created issue  
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.3.3.	GS shall allow an official to update the status of a ticket
 4.	GS shall communicate newly registered issues to authorized officials  
-    4.1.	GS shall create an entry for the registered issue on the GSWP  
-    4.2  GS shall send a notification to authorized officials currently using the GS
+    4.1.	GS shall create an entry for the registered issue on the GSWP
 5.	GS shall provide a cell phone application for technicians  
     5.1.	GS shall display tickets relevant to the technicians
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
@@ -79,12 +78,6 @@ This would be the group of people that receive dispatched issues from the City O
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.1.1.3.	GS shall provide the ticket start date to a user  
         6.1.2.	GS shall allow users to up-vote tickets and for that tickets up-votes to be attached to the issue
 
-REMAINING REQUIREMENTS AS AT DEMO 3  
-1.4.  
-3.1.3.1.1.  
-4.2.  
-5.1.  
-5.1.1.1.2.
 
 ### Subsystems
 
