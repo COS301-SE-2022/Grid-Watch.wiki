@@ -223,3 +223,7 @@ The choice here was primarily between NestJS and ExpressJS as the functionality 
     * How does the technology fit within our architecture? MySQL offers usability and simplistic querying.
 
 Finally our decision was to use PostgreSQL as reliability is essential to our system and any efficiency trade off that would be gained by using MongoDB is outweighed by the scalability of PostGreSQL. 
+
+## Deployment Model
+![GridWatchDeploymentModel](https://user-images.githubusercontent.com/100613227/192832883-56a40126-62da-4ef4-9645-0a83a79cd334.jpg)  
+
