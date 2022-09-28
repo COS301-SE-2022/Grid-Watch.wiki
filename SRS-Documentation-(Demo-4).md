@@ -227,3 +227,4 @@ Finally our decision was to use PostgreSQL as reliability is essential to our sy
 ## Deployment Model
 ![GridWatchDeploymentModel](https://user-images.githubusercontent.com/100613227/192832883-56a40126-62da-4ef4-9645-0a83a79cd334.jpg)  
 
+Our deployment is hosted with Microsoft Azure and compliments our architectural design in that each layer of our system is hosted on a separate machine which compliments the layered architectural pattern. 
