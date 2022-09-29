@@ -57,7 +57,6 @@ This would be the group of people that receive dispatched issues from the City O
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.1.3.3.	GS shall allow an official to update the status of a ticket
 4.	GS shall communicate newly registered issues to authorized officials  
     4.1.	GS shall create an entry for the registered issue on the GSWP  
-    4.2  GS shall send a notification to authorized officials currently using the GS
 5.	GS shall provide a cell phone application for technicians  
     5.1.	GS shall display tickets relevant to the technicians
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
