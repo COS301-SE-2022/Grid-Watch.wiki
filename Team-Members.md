@@ -1,7 +1,12 @@
 #### Github Profiles
- #### Leonardo Wessels
+
+<img align="left" src="https://user-images.githubusercontent.com/93669589/197410828-e76ab2bd-cd2b-4cae-b17a-c5b8cc98284c.png" alt="My Image" height="200px">
+
+#### Leonardo Wessels
 * Personally: I'm Leo and I'm trying to get finish my last year of my BSc Comp Sci degree. I enjoy gaming and coding as a past time and I'm looking forward to working on this project. I fully see this being a solution to a lot of peoples annoyances and I'm already enjoying seeing aspects of the project coming together
 * Professionally: I have multiple years of experince in C++, Java, Php, HTML and Java. I have begun learning many standardised Node modules and Angular in an attempt to keep up to date with modern technologies. I have co-run a business that deals with website and web-app development. More info about me can be found on my [LinkedIn](https://www.linkedin.com/in/leonardo-wessels-b4b473a4/)
+
+<img align="left" src="https://user-images.githubusercontent.com/93669589/197411350-521245b9-40be-44e2-baf9-f22939baaff7.jpg" alt="My Image" height="200px" width="165px">
 
 #### Joshua Young
 * Personally: I am a third year BSc Computer Science student. I am passionate about coding and always strive to succeed. I will be using my coding experience to help and solve these relevant issues that we all face, together with team Denied Access.
